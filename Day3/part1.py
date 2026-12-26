@@ -12,7 +12,8 @@ def buscar_cuadrados(i, j, mapa):
     return cuadrados
 
 
-with open("input.txt") as input:
+ruta = r"/home/alonso/Programacion/advent-of-code-2026/Day3/input.txt"
+with open(ruta) as input:
     mapa = [list(line.strip()) for line in input]
     cuadrados = 0
     for i in range(len(mapa)):

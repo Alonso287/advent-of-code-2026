@@ -27,7 +27,8 @@ def optimal_colors(data):
     return pattern
 
 
-with open("./input.txt") as file:
+ruta = r"/home/alonso/Programacion/advent-of-code-2026/Day2/input.txt"
+with open(ruta) as file:
     input = file.readline()
     data = {"location": 0, "pattern": "roygbv"}
     instrucciones = {i: 0 for i in data["pattern"]}

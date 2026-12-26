@@ -1,4 +1,5 @@
-with open("./input.txt") as file:
+ruta = r"/home/alonso/Programacion/advent-of-code-2026/Day1/input.txt"
+with open(ruta) as file:
     ids = file.readlines()
     frecuencias = {id: 0 for id in ids}
     for id in ids:

@@ -11,7 +11,8 @@ def travel_until(color, data):
     return data
 
 
-with open("./input.txt") as file:
+ruta = r"/home/alonso/Programacion/advent-of-code-2026/Day2/input.txt"
+with open(ruta) as file:
     input = file.readline()
     data = {"location": 0, "pattern": "roygbv"}
     for color in input:
